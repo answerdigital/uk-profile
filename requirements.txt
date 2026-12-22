@@ -30,7 +30,7 @@ compiletojsonschema==0.4.0
     # via hsds-schema-tools
 deepmerge==1.1.0
     # via sphinxcontrib-openapi
-docutils==0.17.1
+docutils==0.23.1
     # via
     #   -r requirements.in
     #   myst-parser
